@@ -1,9 +1,10 @@
 
 #include "app/app.h"
 
+sk_app_t app;
+
 int main(int argc, char *argv[]) {
-    sk_app_t app;
-    if (run(&app) != 0) {
+    if (sk_app_run(&app) != 0) {
         return -1; 
     }
 	return 0;
